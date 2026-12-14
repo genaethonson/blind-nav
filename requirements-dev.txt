@@ -1,0 +1,10 @@
+# Used by CI and for running the test suite without PyTorch.
+pytest
+httpx
+numpy
+opencv-python-headless
+pillow
+pyyaml
+fastapi
+python-multipart
+requests

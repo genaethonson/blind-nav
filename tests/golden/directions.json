@@ -1,0 +1,51 @@
+[
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 50,
+    "bearing": -31.13,
+    "direction": "on your left"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 400,
+    "bearing": -20.39,
+    "direction": "on your left"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 800,
+    "bearing": -6.06,
+    "direction": "ahead"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 960,
+    "bearing": 0.0,
+    "direction": "ahead"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 1100,
+    "bearing": 5.31,
+    "direction": "ahead"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 1500,
+    "bearing": 19.72,
+    "direction": "on your right"
+  },
+  {
+    "width": 1920,
+    "hfov": 65,
+    "cx": 1870,
+    "bearing": 31.13,
+    "direction": "on your right"
+  }
+]

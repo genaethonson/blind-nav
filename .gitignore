@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data and models are large: keep them out of git (version them in cloud storage / MLflow)
+datasets/
+raw_video/
+frames/
+models/
+runs/
+mlruns/
+*.pt
+*.onnx
+*_openvino_model/

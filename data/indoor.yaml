@@ -1,0 +1,16 @@
+# Detector dataset config (YOLO format). Put the dataset at datasets/indoor/ with:
+#   train/images, train/labels, valid/images, valid/labels, test/images, test/labels
+# IMPORTANT: split by scene/video, not by random frame, or the test score will be inflated.
+path: datasets/indoor
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: person
+  1: chair
+  2: table
+  3: door
+  4: whiteboard
+  5: backpack
+  6: trash_can

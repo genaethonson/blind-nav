@@ -1,0 +1,12 @@
+# Slim set for the Docker image (API + Streamlit). CPU-only PyTorch keeps the image small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.4.228
+torch
+opencv-python-headless
+numpy
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+requests
+pillow

@@ -1,0 +1,18 @@
+# Full laptop environment (live demo + API + app + training). Versions match the working install
+# on the project laptop (Python 3.11, Windows). Re-freeze with `pip freeze` if you change anything.
+ultralytics==8.4.228
+torch==2.15.0
+torchvision==0.29.2
+opencv-python==5.1.0.95
+numpy==2.4.6
+record3d==1.4.1
+pyttsx3==2.99
+pywin32==312; sys_platform == "win32"
+mlflow
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+requests
+pillow
+pyyaml
