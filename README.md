@@ -3,7 +3,7 @@
 Final project for COSC 41001 (Deep Learning for Spatial Analysis) and INFT 41000 (Deploying AI Systems).
 
 An iPhone streams RGB video and LiDAR depth to a laptop. A YOLO model detects and tracks indoor objects
-(people, chairs, tables, doors, whiteboards, backpacks, trash cans). The laptop combines each detection with LiDAR
+(people, chairs, tables, doors, backpacks, trash cans). The laptop combines each detection with LiDAR
 depth and the camera geometry to produce short spoken alerts such as *"person approaching, on your left, 3 meters"*
 or *"table ahead, 2 meters"*.
 

@@ -1,16 +1,18 @@
-# Detector dataset config (YOLO format). Put the dataset at datasets/indoor/ with:
+# Detector dataset config (YOLO format). The dataset lives at datasets/indoor/ with:
 #   train/images, train/labels, valid/images, valid/labels, test/images, test/labels
-# IMPORTANT: split by scene/video, not by random frame, or the test score will be inflated.
+# Split by scene/video, not by random frame, or the test score will be inflated.
+#
+# The class numbers below MUST match the Roboflow export (version 1, alphabetical order).
+# If you create a new Roboflow version, copy the names from its exported data.yaml exactly.
 path: datasets/indoor
 train: train/images
 val: valid/images
 test: test/images
 
 names:
-  0: person
+  0: backpack
   1: chair
-  2: table
-  3: door
-  4: whiteboard
-  5: backpack
-  6: trash_can
+  2: door
+  3: person
+  4: table
+  5: trash_can

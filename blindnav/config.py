@@ -14,7 +14,7 @@ CONF_THRESHOLD = float(os.getenv("BLINDNAV_CONF", "0.4"))
 MOVING_CLASSES = {"person"}
 # Fixed obstacles: announced only when close (the USER is moving, so "approaching" is wrong).
 STATIC_CLASSES = {
-    "chair", "table", "dining table", "couch", "door", "whiteboard",
+    "chair", "table", "dining table", "couch", "door",
     "backpack", "trash_can", "tv", "potted plant",
 }
 HAZARD_CLASSES = MOVING_CLASSES | STATIC_CLASSES

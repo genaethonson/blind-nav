@@ -12,6 +12,8 @@ from pathlib import Path
 import mlflow
 from ultralytics import YOLO
 
+from blindnav.datasets import resolved_data_yaml
+
 
 def git_commit() -> str:
     try:
@@ -32,6 +34,7 @@ def main() -> None:
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--dataset-version", default="unversioned", help="e.g. Roboflow version or bucket path")
     args = p.parse_args()
+    data_yaml = resolved_data_yaml(args.data)   # absolute dataset path, see blindnav/datasets.py
 
     mlflow.set_experiment("blindnav-indoor")
     with mlflow.start_run(run_name=args.name):
@@ -39,7 +42,7 @@ def main() -> None:
 
         model = YOLO(args.model)
         model.train(
-            data=args.data, epochs=args.epochs, imgsz=args.imgsz, batch=args.batch,
+            data=data_yaml, epochs=args.epochs, imgsz=args.imgsz, batch=args.batch,
             device=args.device, seed=args.seed, deterministic=True, patience=25,
             hsv_v=0.5,        # lighting changes
             degrees=5,        # phone tilt
@@ -50,7 +53,7 @@ def main() -> None:
         best = save_dir / "weights" / "best.pt"
 
         # Evaluate best weights on the held-out TEST split (not the validation split).
-        metrics = YOLO(str(best)).val(data=args.data, split="test", device=args.device)
+        metrics = YOLO(str(best)).val(data=data_yaml, split="test", device=args.device)
         mlflow.log_metrics({
             "test_map50": float(metrics.box.map50),
             "test_map50_95": float(metrics.box.map),

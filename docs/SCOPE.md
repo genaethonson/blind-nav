@@ -12,7 +12,7 @@ computer vision deployment project (detection and tracking).
 - Model training runs on a cloud platform (GCP, Azure or AWS), as required.
 
 ## In scope
-- Detect and track: person, chair, table, door, whiteboard, backpack, trash can.
+- Detect and track: person, chair, table, door, backpack, trash can.
 - Direction (left / ahead / right) from the bounding box and camera geometry.
 - Distance from LiDAR depth, up to about 5 m.
 - "Approaching" alerts for people, from tracked distance over time.
@@ -44,6 +44,6 @@ computer vision deployment project (detection and tracking).
 |---|---|
 | USB connection to the iPhone is unreliable | Fix early; fall back to Record3D Wi-Fi streaming; keep a recorded demo video |
 | Cloud GPU quota is zero on a new account | Request quota on day one |
-| Too little labeled data for door and whiteboard | Film the demo room; combine with public datasets |
+| Too little labeled data for door | Film the demo room; combine with public datasets |
 | LiDAR degrades in bright sun or on glass | Demo away from windows |
 | Laptop too slow for real time | OpenVINO export, lower image size, skip frames |

@@ -13,3 +13,5 @@ mlruns/
 *.pt
 *.onnx
 *_openvino_model/
+
+*.zip
