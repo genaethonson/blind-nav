@@ -22,7 +22,7 @@ iPhone (Record3D, USB)                 Laptop (Windows, Intel Iris Xe, CPU infer
 
 Browser ─► Streamlit app (app/) ─► FastAPI (api/) ─► blindnav.detector     (Docker)
 
-Training: GCP/Azure/AWS GPU VM ─► train/train.py ─► MLflow ─► models/best.pt ─► OpenVINO export
+Training: AWS GPU VM ─► train/train.py ─► MLflow ─► models/best.pt ─► OpenVINO export
 ```
 
 Scope, targets and risks are in [docs/SCOPE.md](docs/SCOPE.md).
@@ -118,9 +118,11 @@ python scripts/load_test.py --image tests/sample.jpg --requests 200 --concurrenc
 
 ## Team
 
-| Member | Responsibilities |
-|---|---|
-| _name_ | _fill in_ |
+| Lindsay | Deployment and quality: FastAPI service, Streamlit app, Docker, GitHub Actions CI, test plan and test results |
+|Kirsten| Data and training: filming and extracting frames, Roboflow labeling, class balancing, AWS GPU training, experiment tracking with MLflow |
+| Genae | Project lead: scope and requirements, iPhone/Record3D streaming, live pipeline and spoken alerts, final demo |
+
+All members filmed and labeled footage, and each wrote their own section of the report and presentation
 
 ## AI assistance
 

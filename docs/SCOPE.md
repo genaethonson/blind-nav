@@ -8,7 +8,7 @@ computer vision deployment project (detection and tracking).
 - **iPhone 15 Pro Max** (rear camera + LiDAR) as the sensor, streaming over USB with Record3D.
 - **Windows laptop** (Intel Iris Xe, CPU inference) runs the model.
 - Instructor confirmed that phone-as-sensor with laptop inference counts as the assigned hardware deployment
-  (record the date: ____).
+  (record the date: Dec6).
 - Model training runs on a cloud platform (GCP, Azure or AWS), as required.
 
 ## In scope
